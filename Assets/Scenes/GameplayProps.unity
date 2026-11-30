@@ -253,13 +253,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 720025503494924362, guid: d5ab65e9e2759c342bd1bd55138b7020, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1213368192}
-    - targetCorrespondingSourceObject: {fileID: 720025503494924362, guid: d5ab65e9e2759c342bd1bd55138b7020, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1213368201}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d5ab65e9e2759c342bd1bd55138b7020, type: 3}
 --- !u!4 &28145956 stripped
 Transform:
@@ -11929,59 +11923,6 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 8629421409402712103, guid: 8deb233a5a1a8014a956ee2b7592cbf5, type: 3}
---- !u!1 &1213368183 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 720025503494924362, guid: d5ab65e9e2759c342bd1bd55138b7020, type: 3}
-  m_PrefabInstance: {fileID: 28145955}
-  m_PrefabAsset: {fileID: 0}
---- !u!54 &1213368192
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1213368183}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 0
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 112
-  m_CollisionDetection: 0
---- !u!65 &1213368201
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1213368183}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 1.9943814, z: 1}
-  m_Center: {x: 0, y: 1.0382638, z: 0}
 --- !u!1001 &1216530979
 PrefabInstance:
   m_ObjectHideFlags: 0
