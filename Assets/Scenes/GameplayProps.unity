@@ -11488,9 +11488,21 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7384407891785000640, guid: dd6855c7632944b4fbbdc6f14688c782, type: 3}
+      propertyPath: imageGroup
+      value: 
+      objectReference: {fileID: 1148101643}
+    - target: {fileID: 7384407891785000640, guid: dd6855c7632944b4fbbdc6f14688c782, type: 3}
       propertyPath: tutorialManager
       value: 
       objectReference: {fileID: 726391777}
+    - target: {fileID: 7384407891785000640, guid: dd6855c7632944b4fbbdc6f14688c782, type: 3}
+      propertyPath: dialogueTextGroup
+      value: 
+      objectReference: {fileID: 169059544}
+    - target: {fileID: 7384407891785000640, guid: dd6855c7632944b4fbbdc6f14688c782, type: 3}
+      propertyPath: dialoguePanelGroup
+      value: 
+      objectReference: {fileID: 1989388809}
     - target: {fileID: 8384679682732837342, guid: dd6855c7632944b4fbbdc6f14688c782, type: 3}
       propertyPath: m_Color.a
       value: 0.6509804
