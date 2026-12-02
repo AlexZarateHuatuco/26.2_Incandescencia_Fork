@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 7264055787323613289}
   - component: {fileID: 8424741274746372206}
   - component: {fileID: 100594906610156261}
+  - component: {fileID: 2012356924713256098}
   m_Layer: 5
   m_Name: ImagenTutos
   m_TagString: Untagged
@@ -75,3 +76,15 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!225 &2012356924713256098
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 818990577764485183}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
