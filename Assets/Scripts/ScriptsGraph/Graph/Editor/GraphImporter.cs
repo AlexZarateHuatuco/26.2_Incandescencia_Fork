@@ -69,6 +69,47 @@ public class GraphImporter : ScriptedImporter
                     colliderTag = GetInputPortValue<string>(triggerNode.GetInputPortByName(WaitForTriggerNode.COLLIDER_TAG_PORT_NAME))
                 });
                 break;
+            case ShowUINode showNode:
+                runtimeNodes.Add(new ShowUIRuntimeNode
+                {
+                    dialogueText = GetInputPortValue<bool>(
+                        showNode.GetInputPortByName(ShowUINode.DIALOGUE_TEXT_PORT)
+                    ),
+
+                    dialoguePanel = GetInputPortValue<bool>(
+                        showNode.GetInputPortByName(ShowUINode.DIALOGUE_PANEL_PORT)
+                    ),
+
+                    image = GetInputPortValue<bool>(
+                        showNode.GetInputPortByName(ShowUINode.IMAGE_PORT)
+                    ),
+
+                    fadeDuration = GetInputPortValue<float>(
+                        showNode.GetInputPortByName(ShowUINode.FADE_DURATION_PORT)
+                    )
+                });
+                break;
+
+            case HideUINode hideNode:
+                runtimeNodes.Add(new HideUIRuntimeNode
+                {
+                    dialogueText = GetInputPortValue<bool>(
+                        hideNode.GetInputPortByName(HideUINode.DIALOGUE_TEXT_PORT)
+                    ),
+
+                    dialoguePanel = GetInputPortValue<bool>(
+                        hideNode.GetInputPortByName(HideUINode.DIALOGUE_PANEL_PORT)
+                    ),
+
+                    image = GetInputPortValue<bool>(
+                        hideNode.GetInputPortByName(HideUINode.IMAGE_PORT)
+                    ),
+
+                    fadeDuration = GetInputPortValue<float>(
+                        hideNode.GetInputPortByName(HideUINode.FADE_DURATION_PORT)
+                    )
+                });
+                break;
         }
         return runtimeNodes;
     }
