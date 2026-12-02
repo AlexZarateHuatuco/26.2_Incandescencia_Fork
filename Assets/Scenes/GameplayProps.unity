@@ -220,7 +220,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5929946586028396178, guid: d5ab65e9e2759c342bd1bd55138b7020, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -10
+      value: 121.34
       objectReference: {fileID: 0}
     - target: {fileID: 5929946586028396178, guid: d5ab65e9e2759c342bd1bd55138b7020, type: 3}
       propertyPath: m_LocalRotation.w
@@ -11781,6 +11781,18 @@ PrefabInstance:
       propertyPath: dialoguePanelGroup
       value: 
       objectReference: {fileID: 1989388809}
+    - target: {fileID: 7986127617782402969, guid: dd6855c7632944b4fbbdc6f14688c782, type: 3}
+      propertyPath: m_Alpha
+      value: 0.58059186
+      objectReference: {fileID: 0}
+    - target: {fileID: 7986127617782402969, guid: dd6855c7632944b4fbbdc6f14688c782, type: 3}
+      propertyPath: m_Interactable
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7986127617782402969, guid: dd6855c7632944b4fbbdc6f14688c782, type: 3}
+      propertyPath: m_BlocksRaycasts
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8384679682732837342, guid: dd6855c7632944b4fbbdc6f14688c782, type: 3}
       propertyPath: m_Color.a
       value: 0.6509804
@@ -16784,7 +16796,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 203251438097780430, guid: f642a431c367e0c40b05d1cbb6519418, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -10
+      value: 121.34
       objectReference: {fileID: 0}
     - target: {fileID: 1750381473860085575, guid: f642a431c367e0c40b05d1cbb6519418, type: 3}
       propertyPath: m_LocalPosition.x
@@ -16836,7 +16848,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5527421966311522032, guid: f642a431c367e0c40b05d1cbb6519418, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -10
+      value: 121.34
       objectReference: {fileID: 0}
     - target: {fileID: 8081933150363429127, guid: f642a431c367e0c40b05d1cbb6519418, type: 3}
       propertyPath: Target.TrackingTarget

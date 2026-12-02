@@ -188,7 +188,13 @@ MonoBehaviour:
         - rid: 7291305867908481298
         - rid: 7291305867908481300
         - rid: 7291305867908481306
-        m_GraphStickyNoteModels: []
+        m_GraphStickyNoteModels:
+        - rid: 7291305870357692596
+        - rid: 7291305870357692597
+        - rid: 7291305870357692598
+        - rid: 7291305870357692600
+        - rid: 7291305870357692601
+        - rid: 7291305870357692602
         m_GraphPlacematModels: []
         m_GraphVariableModels: []
         m_GraphPortalModels: []
@@ -198,9 +204,9 @@ MonoBehaviour:
         m_LastKnownBounds:
           serializedVersion: 2
           x: -2118.4001
-          y: -1389.6
+          y: -1927.2001
           width: 18532.002
-          height: 2229.6
+          height: 2903.2002
         m_GraphElementMetaData:
         - m_Guid:
             m_Value0: 17058055307665086196
@@ -1487,7 +1493,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: f41658c4ec62baecfc8c37b2a3150131
         m_Version: 2
-        m_Position: {x: -2118.412, y: -1245.4714}
+        m_Position: {x: -2118.4001, y: -1249.6}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -1524,7 +1530,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: c2a3d1ab81b7a7a0bfaf9a67a398e956
         m_Version: 2
-        m_Position: {x: -1308.2728, y: -1238.0085}
+        m_Position: {x: -1308, y: -1241.6}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -1569,7 +1575,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 5d8964c21faec00c99f9db8bebec3b21
         m_Version: 2
-        m_Position: {x: -1030.6729, y: -1237.2086}
+        m_Position: {x: -1030.4, y: -1240.8}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -1614,7 +1620,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 2056c26782515b994e76dab62be486fd
         m_Version: 2
-        m_Position: {x: 377.8871, y: -1214.6942}
+        m_Position: {x: 557.60004, y: -1694.4}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -1671,7 +1677,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 273f65d1e9101f5712437d3880879633
         m_Version: 2
-        m_Position: {x: -478.67285, y: -1234.8086}
+        m_Position: {x: -470.4, y: -1698.4}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -1752,7 +1758,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: d91d47af26cf93d08d40fe6012c7bb38
         m_Version: 2
-        m_Position: {x: -754.67285, y: -1238.0085}
+        m_Position: {x: -754.39996, y: -1241.6}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -1833,7 +1839,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 8a696345489a6dc7a7eeaab85cb0670f
         m_Version: 2
-        m_Position: {x: -193.80266, y: -1237.761}
+        m_Position: {x: -173.6, y: -1698.4}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -1876,7 +1882,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 82f504a00456bc68bf8efce14dc0ca73
         m_Version: 2
-        m_Position: {x: 545.08704, y: -1027.4941}
+        m_Position: {x: 882.4, y: -1694.4}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -1925,7 +1931,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 38d2f58f5b9b6ec89ad1ab522aabac9e
         m_Version: 2
-        m_Position: {x: -15.086548, y: -693.84753}
+        m_Position: {x: -21.584023, y: -818.8971}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -1974,7 +1980,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: f7ba007b340f4aaf8d29dae4936d5f92
         m_Version: 2
-        m_Position: {x: 503.52637, y: -728.9041}
+        m_Position: {x: 549.7876, y: -817.72565}
         m_Title: ImageNode
         m_Tooltip: 
         m_NodePreviewModel:
@@ -2010,7 +2016,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: f1614ab4acf728724a21e3322a324a06
         m_Version: 2
-        m_Position: {x: 1261.7134, y: -514.6476}
+        m_Position: {x: 1509.5126, y: -820.3739}
         m_Title: TutorialNode
         m_Tooltip: 
         m_NodePreviewModel:
@@ -2048,7 +2054,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 9d71b583539019c40d703bbe39d7c434
         m_Version: 2
-        m_Position: {x: 1100.1135, y: -685.84753}
+        m_Position: {x: 1216.6918, y: -819.0798}
         m_Title: TextNode
         m_Tooltip: 
         m_NodePreviewModel:
@@ -2147,7 +2153,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 85ebc563e18cccee2a8f9c4b00f81bc0
         m_Version: 2
-        m_Position: {x: 265.71338, y: -693.0476}
+        m_Position: {x: 255.0733, y: -818.62476}
         m_Title: TextNode
         m_Tooltip: 
         m_NodePreviewModel:
@@ -2228,7 +2234,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 935dc838587b634d033a476b9dd68b8e
         m_Version: 2
-        m_Position: {x: 2449.9465, y: -281.13947}
+        m_Position: {x: 261.63538, y: -78.06143}
         m_Title: TextNode
         m_Tooltip: 
         m_NodePreviewModel:
@@ -2266,7 +2272,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 166165dbd4d4207eaeca36896755756c
         m_Version: 2
-        m_Position: {x: 2150.794, y: -286.1284}
+        m_Position: {x: -37.517212, y: -83.050354}
         m_Title: TextNode
         m_Tooltip: 
         m_NodePreviewModel:
@@ -2358,7 +2364,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 7e4c5981eda18fd2f5fd20b3b79979ab
         m_Version: 2
-        m_Position: {x: 2756.441, y: -282.97568}
+        m_Position: {x: 568.12976, y: -79.897644}
         m_Title: TextNode
         m_Tooltip: 
         m_NodePreviewModel:
@@ -2644,7 +2650,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 245dc4ce37f9ac62e20f978c9134e784
         m_Version: 2
-        m_Position: {x: 3375.4497, y: -279.90817}
+        m_Position: {x: 10.083374, y: 792.05054}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -2687,7 +2693,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: db2a6d03edf9863e65d91c88efbc8ac2
         m_Version: 2
-        m_Position: {x: 3973.2246, y: -268.95886}
+        m_Position: {x: 593.0917, y: 802.9999}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -2736,7 +2742,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 3facf4ecfa8c54f7ceae77c50c406db8
         m_Version: 2
-        m_Position: {x: 1574.6409, y: -287.9173}
+        m_Position: {x: 2142.821, y: -822.0494}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -2785,7 +2791,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 268fdb11e14418998bf02e423d6e25dc
         m_Version: 2
-        m_Position: {x: 1852.2991, y: -284.38593}
+        m_Position: {x: -336.0121, y: -81.30789}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -4682,7 +4688,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 626ec52f2e12dc911643308facff6929
         m_Version: 2
-        m_Position: {x: -1641.8789, y: -1240.5906}
+        m_Position: {x: -1641.6001, y: -1244}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -4775,7 +4781,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 23833ae12aa34bb16cf756b6534ba37b
         m_Version: 2
-        m_Position: {x: 116.555145, y: -1389.5919}
+        m_Position: {x: 201.59999, y: -1696.8}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -4836,7 +4842,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 04ba14df79f3f57a0a56c7c402e99b59
         m_Version: 2
-        m_Position: {x: -333.61096, y: -690.4381}
+        m_Position: {x: -329.34393, y: -832.74524}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -4961,7 +4967,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: c5cf3ee91fd793aa2646a270e789c1dc
         m_Version: 2
-        m_Position: {x: 831.1895, y: -816.6365}
+        m_Position: {x: 891.53046, y: -820.8201}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -5022,7 +5028,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 900d1faa0032c823f797f2e6344e7694
         m_Version: 2
-        m_Position: {x: 1259.0212, y: -293.75226}
+        m_Position: {x: 1827.2014, y: -821.50024}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -5147,7 +5153,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: ce8eb1f4fbdb9cc376e0d2e6e7f78ad2
         m_Version: 2
-        m_Position: {x: 3060.1304, y: -280.8177}
+        m_Position: {x: -305.23596, y: 791.141}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -5272,7 +5278,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 07600073200908c80b960569f673012e
         m_Version: 2
-        m_Position: {x: 3651.3306, y: -278.6773}
+        m_Position: {x: 276.11975, y: 793.2814}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -5519,7 +5525,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 6235665e1b1503cacf740923bc4823c6
         m_Version: 2
-        m_Position: {x: 2453.7732, y: -5.376648}
+        m_Position: {x: 273.49487, y: 330.6234}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -5568,7 +5574,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 68c75f3619d68a2fd480af613cb30aff
         m_Version: 2
-        m_Position: {x: 1873.2705, y: -14.1848755}
+        m_Position: {x: -307.0078, y: 321.8152}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -5643,7 +5649,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 2c609a79283c248bf325f5ddb024031e
         m_Version: 2
-        m_Position: {x: 2154.64, y: -8.123413}
+        m_Position: {x: -25.638428, y: 327.87665}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -5768,7 +5774,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 4a58892a3b40ddf5383d5790a15b1e39
         m_Version: 2
-        m_Position: {x: 2741.2705, y: -3.4109802}
+        m_Position: {x: 560.9922, y: 332.58908}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -5849,7 +5855,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 86e5c6d986b3a529d7191f6ae07720aa
         m_Version: 2
-        m_Position: {x: 3059.6704, y: -0.61260986}
+        m_Position: {x: 879.3921, y: 335.38745}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -5930,7 +5936,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 8558142b21b61220831130ac354401cc
         m_Version: 2
-        m_Position: {x: 3343.6707, y: -2.0118408}
+        m_Position: {x: 1163.3923, y: 333.98822}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -7837,7 +7843,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 6e5697f5d1a96319658e1c2e7af9683c
         m_Version: 2
-        m_Position: {x: -1970.16, y: -1242.1654}
+        m_Position: {x: -1970.4, y: -1245.6}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -7952,3 +7958,123 @@ MonoBehaviour:
           m_PortDirection: 1
           m_PortOrientation: 0
           m_Title: Input
+    - rid: 7291305870357692596
+      type: {class: StickyNoteModel, ns: Unity.GraphToolkit.Editor, asm: Unity.GraphToolkit.Internal.Editor}
+      data:
+        m_Guid:
+          m_Value0: 7799265028853632356
+          m_Value1: 2422115412778590476
+        m_HashGuid:
+          serializedVersion: 2
+          Hash: 648df2b1388e3c6c0ca1aa8f22159d21
+        m_Version: 2
+        m_Title: Inicio
+        m_Contents: 
+        m_ThemeName: Classic
+        m_TextSizeName: Small
+        m_Position:
+          serializedVersion: 2
+          x: -1301.267
+          y: -1424.8776
+          width: 214.76685
+          height: 114.76672
+    - rid: 7291305870357692597
+      type: {class: StickyNoteModel, ns: Unity.GraphToolkit.Editor, asm: Unity.GraphToolkit.Internal.Editor}
+      data:
+        m_Guid:
+          m_Value0: 8932517191829804477
+          m_Value1: 13781393266554322957
+        m_HashGuid:
+          serializedVersion: 2
+          Hash: bdd515390fadf67b0d40eeb2285841bf
+        m_Version: 2
+        m_Title: Movimiento
+        m_Contents: 
+        m_ThemeName: Classic
+        m_TextSizeName: Small
+        m_Position:
+          serializedVersion: 2
+          x: 190.11115
+          y: -1927.4102
+          width: 485.48932
+          height: 125.54443
+    - rid: 7291305870357692598
+      type: {class: StickyNoteModel, ns: Unity.GraphToolkit.Editor, asm: Unity.GraphToolkit.Internal.Editor}
+      data:
+        m_Guid:
+          m_Value0: 16222388752614971867
+          m_Value1: 15743000445054352569
+        m_HashGuid:
+          serializedVersion: 2
+          Hash: db59e8df9e8021e1b9fc47aa7e5f7ada
+        m_Version: 2
+        m_Title: "L\xE1mpara"
+        m_Contents: 
+        m_ThemeName: Classic
+        m_TextSizeName: Small
+        m_Position:
+          serializedVersion: 2
+          x: 340.78162
+          y: -1056.7611
+          width: 200
+          height: 160
+    - rid: 7291305870357692600
+      type: {class: StickyNoteModel, ns: Unity.GraphToolkit.Editor, asm: Unity.GraphToolkit.Internal.Editor}
+      data:
+        m_Guid:
+          m_Value0: 1402465590332774381
+          m_Value1: 10128328294518452781
+        m_HashGuid:
+          serializedVersion: 2
+          Hash: ed577e19068f76132d724ff3eb0c8f8c
+        m_Version: 2
+        m_Title: Puerta Bloqueada
+        m_Contents: 
+        m_ThemeName: Classic
+        m_TextSizeName: Small
+        m_Position:
+          serializedVersion: 2
+          x: -288.8499
+          y: 188.47763
+          width: 229.6
+          height: 111.055695
+    - rid: 7291305870357692601
+      type: {class: StickyNoteModel, ns: Unity.GraphToolkit.Editor, asm: Unity.GraphToolkit.Internal.Editor}
+      data:
+        m_Guid:
+          m_Value0: 12764291179693414749
+          m_Value1: 1641213661346161074
+        m_HashGuid:
+          serializedVersion: 2
+          Hash: 5d19472733df23b1b2610e2521c3c616
+        m_Version: 2
+        m_Title: Texto Oculto
+        m_Contents: 
+        m_ThemeName: Classic
+        m_TextSizeName: Small
+        m_Position:
+          serializedVersion: 2
+          x: -266.11395
+          y: -203.66945
+          width: 137.26402
+          height: 99.99999
+    - rid: 7291305870357692602
+      type: {class: StickyNoteModel, ns: Unity.GraphToolkit.Editor, asm: Unity.GraphToolkit.Internal.Editor}
+      data:
+        m_Guid:
+          m_Value0: 6251373418837865953
+          m_Value1: 14921222450544606905
+        m_HashGuid:
+          serializedVersion: 2
+          Hash: e17526d40057c156b97e4b43c3d412cf
+        m_Version: 2
+        m_Title: "Panel C\xF3digo"
+        m_Contents: 
+        m_ThemeName: Classic
+        m_TextSizeName: Small
+        m_Position:
+          serializedVersion: 2
+          x: -282.75702
+          y: 658.18585
+          width: 175.6715
+          height: 111.20001
