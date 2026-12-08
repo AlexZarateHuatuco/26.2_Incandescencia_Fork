@@ -8,6 +8,8 @@ public class PuzzleButton : PuzzleComponent, IInteractable
     [Header("Non-Toggle Mode")]
     [SerializeField][Min(0.01f)] private float toggleBackTimer = 5.0f;
 
+    [SerializeField] private FibonacciTime fibonacciTime;
+
     private Coroutine toggleCoroutine;
     private float remainingTime = 0.0f;
 
@@ -39,7 +41,13 @@ public class PuzzleButton : PuzzleComponent, IInteractable
 
     protected override void Activate()
     {
+        bool wasActive = isActive;
         base.Activate();
+
+        if (!wasActive && fibonacciTime != null)
+        {
+            fibonacciTime.CompleteRoom();
+        }
 
         if (!isToggleMode)
         {

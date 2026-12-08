@@ -66,4 +66,11 @@ public class MonsterSummonManager : MonoBehaviour
 
 		spawnerTransform.position = new Vector3(spawnerTransform.position.x, spawnerTransform.position.y, spawnerTransform.position.z + monsterTeleportStep);
     }
+
+    public void SetNewCountdown(float newTime)
+    {
+        countdown = Mathf.Max(0f, newTime);
+        backupCountdown = countdown;
+        monsterHasBeenSummoned = false;
+    }
 }

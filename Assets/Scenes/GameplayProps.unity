@@ -886,6 +886,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3658290050301045983, guid: 347998c5482c4784ba6855c0da454e37, type: 3}
+      propertyPath: fibonacciTime
+      value: 
+      objectReference: {fileID: 1653873299}
+    - target: {fileID: 3658290050301045983, guid: 347998c5482c4784ba6855c0da454e37, type: 3}
       propertyPath: navmeshAreaName
       value: Room5
       objectReference: {fileID: 0}
@@ -6818,6 +6822,10 @@ PrefabInstance:
       value: MarcoLlaves (1)
       objectReference: {fileID: 0}
     - target: {fileID: 5193751555753769138, guid: 97a1ebae7f1cd5a469f05953171e21ae, type: 3}
+      propertyPath: fibonacciTime
+      value: 
+      objectReference: {fileID: 1653873299}
+    - target: {fileID: 5193751555753769138, guid: 97a1ebae7f1cd5a469f05953171e21ae, type: 3}
       propertyPath: navmeshAreaName
       value: Room4
       objectReference: {fileID: 0}
@@ -7413,6 +7421,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: MarcoLlaves
       objectReference: {fileID: 0}
+    - target: {fileID: 5193751555753769138, guid: 97a1ebae7f1cd5a469f05953171e21ae, type: 3}
+      propertyPath: fibonacciTime
+      value: 
+      objectReference: {fileID: 1653873299}
     - target: {fileID: 5193751555753769138, guid: 97a1ebae7f1cd5a469f05953171e21ae, type: 3}
       propertyPath: navmeshAreaName
       value: Room2
@@ -9453,6 +9465,7 @@ Transform:
   - {fileID: 252926685}
   - {fileID: 424790491761494180}
   - {fileID: 9082103775106022322}
+  - {fileID: 1653873298}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &959284440
@@ -9491,6 +9504,10 @@ PrefabInstance:
       propertyPath: showExpectedCode
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5393754225796491561, guid: 857282e595fafed44a715c83bdbc1d19, type: 3}
+      propertyPath: fibonacciTime
+      value: 
+      objectReference: {fileID: 1653873299}
     - target: {fileID: 5393754225796491561, guid: 857282e595fafed44a715c83bdbc1d19, type: 3}
       propertyPath: OnPasswordWrong.m_PersistentCalls.m_Calls.Array.size
       value: 1
@@ -11670,6 +11687,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3658290050301045983, guid: 347998c5482c4784ba6855c0da454e37, type: 3}
+      propertyPath: fibonacciTime
+      value: 
+      objectReference: {fileID: 1653873299}
     - target: {fileID: 3658290050301045983, guid: 347998c5482c4784ba6855c0da454e37, type: 3}
       propertyPath: navmeshAreaName
       value: Room3
@@ -16662,6 +16683,55 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 48094f540f99119489b57aea68533d3c, type: 3}
   m_PrefabInstance: {fileID: 2136944192}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1653873297
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1653873298}
+  - component: {fileID: 1653873299}
+  m_Layer: 0
+  m_Name: FibonacciTimeManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1653873298
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1653873297}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 956634535}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1653873299
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1653873297}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2c2dfb3373bf674c964b14ffef832f1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FibonacciTime
+  baseTime: 30
+  fibonacciMultiplier: 2
+  completeRooms: 0
+  currentTime: 30
+  monsterSummonManager: {fileID: 1434113554}
 --- !u!1001 &1663710115
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17577,6 +17647,10 @@ PrefabInstance:
       value: MarcoLlaves
       objectReference: {fileID: 0}
     - target: {fileID: 5193751555753769138, guid: 97a1ebae7f1cd5a469f05953171e21ae, type: 3}
+      propertyPath: fibonacciTime
+      value: 
+      objectReference: {fileID: 1653873299}
+    - target: {fileID: 5193751555753769138, guid: 97a1ebae7f1cd5a469f05953171e21ae, type: 3}
       propertyPath: navmeshAreaName
       value: Room5
       objectReference: {fileID: 0}
@@ -17913,6 +17987,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: "PuzzleC\xF3digo"
       objectReference: {fileID: 0}
+    - target: {fileID: 5393754225796491561, guid: 857282e595fafed44a715c83bdbc1d19, type: 3}
+      propertyPath: fibonacciTime
+      value: 
+      objectReference: {fileID: 1653873299}
     - target: {fileID: 5393754225796491561, guid: 857282e595fafed44a715c83bdbc1d19, type: 3}
       propertyPath: OnPasswordWrong.m_PersistentCalls.m_Calls.Array.size
       value: 1
