@@ -43,7 +43,6 @@ public class RoomTimeUI : MonoBehaviour
             }
         }
 
-        Debug.Log($"[RoomTimeUI] Sala #{completedRoomsCount} | tiempo: {currentRoomTimer:F2}s | mejor antes: {bestRoomTime:F2}s");
         currentRoomTimer = 0f;
         RefreshUI();
     }
@@ -72,17 +71,31 @@ public class RoomTimeUI : MonoBehaviour
         }
     }
 
+    public string FormatMinutestoSeconds(float timeInSeconds)
+    {
+        if (timeInSeconds < 0f)
+        {
+            timeInSeconds = 0f;
+        }
+
+        int totalSeconds = Mathf.FloorToInt(timeInSeconds);
+        int minutes = totalSeconds / 60;
+        int seconds = totalSeconds % 60;
+
+        return $"{minutes:00}:{seconds:00}";
+    }
+
     private void RefreshUI()
     {
         if (averageTimeText != null)
         {
             if (completedRoomsCount > 0)
             {
-                averageTimeText.text = $"Promedio por sala: {GetAverageRoomTime()}s";
+                averageTimeText.text = $"AverageTime: {FormatMinutestoSeconds(GetAverageRoomTime())}";
             }
             else
             {
-                averageTimeText.text = "Promedio por sala: --";
+                averageTimeText.text = "AverageTime: --";
             }
         }
 
@@ -90,11 +103,11 @@ public class RoomTimeUI : MonoBehaviour
         {
             if (completedRoomsCount > 0)
             {
-                bestTimeText.text = $"Tiempo más corto: {GetBestRoomTime()}s";
+                bestTimeText.text = $"BestTime: {FormatMinutestoSeconds(GetBestRoomTime())}";
             }
             else
             {
-                bestTimeText.text = "Tiempo más corto: --";
+                bestTimeText.text = "BestTime: --";
             }
         }
     }

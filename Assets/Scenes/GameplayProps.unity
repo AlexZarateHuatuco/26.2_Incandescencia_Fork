@@ -886,6 +886,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3658290050301045983, guid: 347998c5482c4784ba6855c0da454e37, type: 3}
+      propertyPath: roomTimeUI
+      value: 
+      objectReference: {fileID: 731680980}
+    - target: {fileID: 3658290050301045983, guid: 347998c5482c4784ba6855c0da454e37, type: 3}
       propertyPath: creditsTimeUI
       value: 
       objectReference: {fileID: 0}
@@ -6963,6 +6967,10 @@ PrefabInstance:
       value: MarcoLlaves (1)
       objectReference: {fileID: 0}
     - target: {fileID: 5193751555753769138, guid: 97a1ebae7f1cd5a469f05953171e21ae, type: 3}
+      propertyPath: roomTimeUI
+      value: 
+      objectReference: {fileID: 731680980}
+    - target: {fileID: 5193751555753769138, guid: 97a1ebae7f1cd5a469f05953171e21ae, type: 3}
       propertyPath: creditsTimeUI
       value: 
       objectReference: {fileID: 0}
@@ -7566,6 +7574,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: MarcoLlaves
       objectReference: {fileID: 0}
+    - target: {fileID: 5193751555753769138, guid: 97a1ebae7f1cd5a469f05953171e21ae, type: 3}
+      propertyPath: roomTimeUI
+      value: 
+      objectReference: {fileID: 731680980}
     - target: {fileID: 5193751555753769138, guid: 97a1ebae7f1cd5a469f05953171e21ae, type: 3}
       propertyPath: creditsTimeUI
       value: 
@@ -9704,6 +9716,10 @@ PrefabInstance:
       propertyPath: showExpectedCode
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5393754225796491561, guid: 857282e595fafed44a715c83bdbc1d19, type: 3}
+      propertyPath: roomTimeUI
+      value: 
+      objectReference: {fileID: 731680980}
     - target: {fileID: 5393754225796491561, guid: 857282e595fafed44a715c83bdbc1d19, type: 3}
       propertyPath: creditsTimeUI
       value: 
@@ -11891,6 +11907,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3658290050301045983, guid: 347998c5482c4784ba6855c0da454e37, type: 3}
+      propertyPath: roomTimeUI
+      value: 
+      objectReference: {fileID: 731680980}
     - target: {fileID: 3658290050301045983, guid: 347998c5482c4784ba6855c0da454e37, type: 3}
       propertyPath: creditsTimeUI
       value: 
@@ -17860,6 +17880,10 @@ PrefabInstance:
       value: MarcoLlaves
       objectReference: {fileID: 0}
     - target: {fileID: 5193751555753769138, guid: 97a1ebae7f1cd5a469f05953171e21ae, type: 3}
+      propertyPath: roomTimeUI
+      value: 
+      objectReference: {fileID: 731680980}
+    - target: {fileID: 5193751555753769138, guid: 97a1ebae7f1cd5a469f05953171e21ae, type: 3}
       propertyPath: creditsTimeUI
       value: 
       objectReference: {fileID: 0}
@@ -18204,6 +18228,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: "PuzzleC\xF3digo"
       objectReference: {fileID: 0}
+    - target: {fileID: 5393754225796491561, guid: 857282e595fafed44a715c83bdbc1d19, type: 3}
+      propertyPath: roomTimeUI
+      value: 
+      objectReference: {fileID: 731680980}
     - target: {fileID: 5393754225796491561, guid: 857282e595fafed44a715c83bdbc1d19, type: 3}
       propertyPath: creditsTimeUI
       value: 
