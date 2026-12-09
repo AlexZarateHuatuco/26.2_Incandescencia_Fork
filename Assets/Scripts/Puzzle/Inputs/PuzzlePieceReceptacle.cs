@@ -12,6 +12,7 @@ public class PuzzlePieceReceptacle : PuzzleComponent, IPuzzleProgressProvider, I
 	[SerializeField] private string navmeshAreaName;
 
 	[SerializeField] private FibonacciTime fibonacciTime;
+	[SerializeField] private RoomTimeUI roomTimeUI;
 	private GameplayUIManager guim;
 
 	readonly private List<GameObject> piecesGOs = new();
@@ -99,6 +100,23 @@ public class PuzzlePieceReceptacle : PuzzleComponent, IPuzzleProgressProvider, I
 				{
 					fibonacciTime.CompleteRoom();
 				}
+				else
+				{
+                    RoomTimeUI targetRoomTime;
+                    if (roomTimeUI != null)
+                    {
+                        targetRoomTime = roomTimeUI;
+                    }
+                    else
+                    {
+                        targetRoomTime = RoomTimeUI.Instance;
+                    }
+
+                    if (targetRoomTime != null)
+                    {
+                        targetRoomTime.RegisterRoomCompleted();
+                    }
+                }
             }
 		}
 	}

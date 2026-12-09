@@ -6,6 +6,8 @@ public class FibonacciTime : MonoBehaviour
     [SerializeField] private int completeRooms = 0;
     [SerializeField] private float currentTime = 30f;
 
+    [SerializeField] private RoomTimeUI roomTimeUI;
+
     [SerializeField] private MonsterSummonManager monsterSummonManager;
     public float CurrentTime => currentTime;
     public int CompleteRooms => completeRooms;
@@ -17,6 +19,21 @@ public class FibonacciTime : MonoBehaviour
 
     public void CompleteRoom()
     {
+        RoomTimeUI targetRoomTime;
+        if (roomTimeUI != null)
+        {
+            targetRoomTime = roomTimeUI;
+        }
+        else
+        {
+            targetRoomTime = RoomTimeUI.Instance;
+        }
+
+        if (targetRoomTime != null)
+        {
+            targetRoomTime.RegisterRoomCompleted();
+        }
+
         completeRooms++;
 
         int extraFibonacci = ObtainFibonacci(completeRooms);
