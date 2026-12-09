@@ -1,29 +1,39 @@
 using UnityEngine;
 using TMPro;
+using NUnit.Framework;
+using System.Collections.Generic;
+using System.Linq;
 public class FibonacciKeycode: MonoBehaviour 
 {
     
     public TextMeshProUGUI textoNumero1;     
     public TextMeshProUGUI textoNumero2;   
     public TextMeshProUGUI textoNumero3;
-    public TextMeshProUGUI textoNumero4; 
+    public TextMeshProUGUI textoNumero4;
+
+    public static FibonacciKeycode Instance;
     
    
     private int[] codigoPuerta = new int[4]; // 4 slots para los 4 números
     
     // Este es el limite para no pasarse de largo cuando haya números grandes
     
-    public int limiteFibonacci = 10; 
+    public int limiteFibonacci = 10;
 
-   
-    void Start()
+
+    private void Awake()
     {
-        HacerCodigoFibonacci(); 
-        MostrarEnLosTextos(); 
+        if (Instance == null)
+        {
+            Instance = this;
+            DontDestroyOnLoad(gameObject);
+        }
+        else
+            Destroy(gameObject);
     }
 
-    
-    void HacerCodigoFibonacci()
+
+    public string HacerCodigoFibonacci(int digitos = 4)
     {
        
         int[] fibonacciNormal = new int[limiteFibonacci + 1];
@@ -42,7 +52,7 @@ public class FibonacciKeycode: MonoBehaviour
         }
         
         // Aquí va lo de duplicar y que sean de UN dígito (0 al 9)
-        System.Collections.Generic.List<int> numerosBuenos = new System.Collections.Generic.List<int>();
+        List<int> numerosBuenos = new List<int>();
         
 
         for (int i = 0; i <= limiteFibonacci; i++)
@@ -70,11 +80,18 @@ public class FibonacciKeycode: MonoBehaviour
          
             codigoPuerta[i] = numerosBuenos[indiceAleatorio];
         }
+
+        MostrarEnLosTextos();
+
+        List<int> rango = codigoPuerta.ToList().GetRange(0, digitos);
+        string resultado = string.Concat(rango);
         
-        Debug.Log("El código es: " + codigoPuerta[0] + codigoPuerta[1] + codigoPuerta[2] + codigoPuerta[3]);
+        Debug.Log("El código es: " + resultado);
+
+        return resultado;
     }
 
-    void MostrarEnLosTextos()
+    private void MostrarEnLosTextos()
     {
         textoNumero1.text = codigoPuerta[0].ToString(); // primer dígito
         textoNumero2.text = codigoPuerta[1].ToString(); // segundo dígito
