@@ -5071,7 +5071,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 699911435482934744, guid: 74bf605b3f4c7cc4da627f129b20f631, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 14
+      value: 12
       objectReference: {fileID: 0}
     - target: {fileID: 699911435482934744, guid: 74bf605b3f4c7cc4da627f129b20f631, type: 3}
       propertyPath: m_LocalPosition.z
@@ -14025,15 +14025,15 @@ PrefabInstance:
       objectReference: {fileID: 1989388809}
     - target: {fileID: 7986127617782402969, guid: dd6855c7632944b4fbbdc6f14688c782, type: 3}
       propertyPath: m_Alpha
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7986127617782402969, guid: dd6855c7632944b4fbbdc6f14688c782, type: 3}
       propertyPath: m_Interactable
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7986127617782402969, guid: dd6855c7632944b4fbbdc6f14688c782, type: 3}
       propertyPath: m_BlocksRaycasts
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8384679682732837342, guid: dd6855c7632944b4fbbdc6f14688c782, type: 3}
       propertyPath: m_Color.a
