@@ -17,6 +17,8 @@ public class JumpscareController : MonoBehaviour
     };
 
     public float blackDuration = 0.7f;
+    [Header("Temblor")]
+    public float shakeIntensity = 12f;
     public UnityEvent onJumpscareFinished = new UnityEvent();
 
     private bool isPlaying = false;
@@ -58,9 +60,13 @@ public class JumpscareController : MonoBehaviour
         StartCoroutine(JumpscareSequence());
     }
 
+
     IEnumerator JumpscareSequence()
     {
         isPlaying = true;
+
+        Vector2 originalPosition =
+            jumpscareImage.rectTransform.anchoredPosition;
 
         jumpscareImage.color = Color.white;
         jumpscareImage.preserveAspect = true;
@@ -70,8 +76,31 @@ public class JumpscareController : MonoBehaviour
         {
             jumpscareImage.sprite = frames[i];
 
-            yield return new WaitForSecondsRealtime(frameDurations[i]);
+            float elapsedTime = 0f;
+
+            while (elapsedTime < frameDurations[i])
+            {
+                float intensity = shakeIntensity;
+
+                if (i == frames.Length - 1)
+                {
+                    intensity = shakeIntensity * 1.5f;
+                }
+
+                float x = Random.Range(-intensity, intensity);
+                float y = Random.Range(-intensity, intensity);
+
+                jumpscareImage.rectTransform.anchoredPosition =
+                    originalPosition + new Vector2(x, y);
+
+                yield return null;
+
+                elapsedTime += Time.unscaledDeltaTime;
+            }
         }
+
+        jumpscareImage.rectTransform.anchoredPosition =
+            originalPosition;
 
         jumpscareImage.sprite = null;
         jumpscareImage.preserveAspect = false;
