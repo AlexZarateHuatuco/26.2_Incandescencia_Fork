@@ -1,0 +1,85 @@
+
+using System.Collections;
+using UnityEngine;
+using UnityEngine.UI;
+using UnityEngine.Events;
+
+public class JumpscareController : MonoBehaviour
+{
+    [Header("Imagenes")]
+    public Image jumpscareImage;
+    public Sprite[] frames;
+
+    [Header("Tiempos")]
+    public float[] frameDurations =
+    {
+        0.15f, 0.12f, 0.10f, 0.08f, 0.35f
+    };
+
+    public float blackDuration = 0.7f;
+    public UnityEvent onJumpscareFinished = new UnityEvent();
+
+    private bool isPlaying = false;
+
+    void Start()
+    {
+        if (jumpscareImage != null)
+        {
+            jumpscareImage.enabled = false;
+        }
+    }
+
+    [ContextMenu("Probar Jumpscare")]
+    public void PlayJumpscare()
+    {
+        if (!Application.isPlaying)
+        {
+            return;
+        }
+
+        if (isPlaying == true)
+        {
+            return;
+        }
+
+        if (jumpscareImage == null)
+        {
+            Debug.Log("Falta asignar la imagen del jumpscare.");
+            return;
+        }
+
+        if (frames.Length == 0 ||
+            frames.Length != frameDurations.Length)
+        {
+            Debug.Log("Revisa las imagenes y sus tiempos.");
+            return;
+        }
+
+        StartCoroutine(JumpscareSequence());
+    }
+
+    IEnumerator JumpscareSequence()
+    {
+        isPlaying = true;
+
+        jumpscareImage.color = Color.white;
+        jumpscareImage.preserveAspect = true;
+        jumpscareImage.enabled = true;
+
+        for (int i = 0; i < frames.Length; i++)
+        {
+            jumpscareImage.sprite = frames[i];
+
+            yield return new WaitForSecondsRealtime(frameDurations[i]);
+        }
+
+        jumpscareImage.sprite = null;
+        jumpscareImage.preserveAspect = false;
+        jumpscareImage.color = Color.black;
+
+        yield return new WaitForSecondsRealtime(blackDuration);
+
+        onJumpscareFinished.Invoke();
+    }
+
+}

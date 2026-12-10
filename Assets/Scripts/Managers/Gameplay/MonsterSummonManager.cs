@@ -1,3 +1,4 @@
+
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
@@ -6,6 +7,9 @@ public class MonsterSummonManager : MonoBehaviour
 {
     [SerializeField][Min(0.0f)] private float countdown;
     [SerializeField] private MonsterSpawner spawner;
+
+    [SerializeField] private JumpscareController jumpscareController;
+
     public int monsterTeleportStep = 26;
 
     private List<LightSrcComponent> lights = new();
@@ -18,7 +22,11 @@ public class MonsterSummonManager : MonoBehaviour
     private void Awake()
     {
         backupCountdown = countdown;
-        lights = FindObjectsByType<LightSrcComponent>(FindObjectsInactive.Include, FindObjectsSortMode.None).ToList();
+
+        lights = FindObjectsByType<LightSrcComponent>(
+            FindObjectsInactive.Include,
+            FindObjectsSortMode.None
+        ).ToList();
 
         foreach (LightSrcComponent light in lights)
         {
@@ -34,7 +42,6 @@ public class MonsterSummonManager : MonoBehaviour
         if (countdown > 0.0f && activeLightsCount > 0)
         {
             countdown = Mathf.Max(countdown - Time.deltaTime, 0);
-            // Debug.Log($"Restante: {countdown}");
         }
 
         if (!monsterHasBeenSummoned && countdown == 0.0f)
@@ -54,8 +61,13 @@ public class MonsterSummonManager : MonoBehaviour
 
     private void Summon()
     {
-        Debug.Log("¡CORRE!");
-        spawner.Spawn();
+        if (jumpscareController == null)
+        {
+            Debug.LogError("Falta asignar el jumpscare.");
+            return;
+        }
+
+        jumpscareController.PlayJumpscare();
     }
 
     public void ResetTimer()
@@ -64,6 +76,10 @@ public class MonsterSummonManager : MonoBehaviour
 
         Transform spawnerTransform = spawner.transform.parent;
 
-		spawnerTransform.position = new Vector3(spawnerTransform.position.x, spawnerTransform.position.y, spawnerTransform.position.z + monsterTeleportStep);
+        spawnerTransform.position = new Vector3(
+            spawnerTransform.position.x,
+            spawnerTransform.position.y,
+            spawnerTransform.position.z + monsterTeleportStep
+        );
     }
 }
