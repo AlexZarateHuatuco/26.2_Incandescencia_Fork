@@ -12274,15 +12274,15 @@ PrefabInstance:
       objectReference: {fileID: 1989388809}
     - target: {fileID: 7986127617782402969, guid: dd6855c7632944b4fbbdc6f14688c782, type: 3}
       propertyPath: m_Alpha
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7986127617782402969, guid: dd6855c7632944b4fbbdc6f14688c782, type: 3}
       propertyPath: m_Interactable
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7986127617782402969, guid: dd6855c7632944b4fbbdc6f14688c782, type: 3}
       propertyPath: m_BlocksRaycasts
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8384679682732837342, guid: dd6855c7632944b4fbbdc6f14688c782, type: 3}
       propertyPath: m_Color.a
@@ -12330,7 +12330,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9107576561082876676, guid: dd6855c7632944b4fbbdc6f14688c782, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -23730,7 +23730,7 @@ PrefabInstance:
       objectReference: {fileID: 414034996}
     - target: {fileID: 1711458971044616976, guid: 5ec45365985123946943c0d6dc0e865a, type: 3}
       propertyPath: countdown
-      value: 5
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 1711458971044616976, guid: 5ec45365985123946943c0d6dc0e865a, type: 3}
       propertyPath: jumpscareController
