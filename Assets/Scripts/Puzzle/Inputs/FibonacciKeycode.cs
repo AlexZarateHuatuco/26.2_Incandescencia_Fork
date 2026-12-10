@@ -6,10 +6,10 @@ using System.Linq;
 public class FibonacciKeycode: MonoBehaviour 
 {
     
-    public TextMeshProUGUI textoNumero1;     
-    public TextMeshProUGUI textoNumero2;   
-    public TextMeshProUGUI textoNumero3;
-    public TextMeshProUGUI textoNumero4;
+    //public TextMeshProUGUI textoNumero1;     
+    //public TextMeshProUGUI textoNumero2;   
+    //public TextMeshProUGUI textoNumero3;
+    //public TextMeshProUGUI textoNumero4;
 
     public static FibonacciKeycode Instance;
     
@@ -81,7 +81,7 @@ public class FibonacciKeycode: MonoBehaviour
             codigoPuerta[i] = numerosBuenos[indiceAleatorio];
         }
 
-        MostrarEnLosTextos();
+        //MostrarEnLosTextos();
 
         List<int> rango = codigoPuerta.ToList().GetRange(0, digitos);
         string resultado = string.Concat(rango);
@@ -91,11 +91,11 @@ public class FibonacciKeycode: MonoBehaviour
         return resultado;
     }
 
-    private void MostrarEnLosTextos()
-    {
-        textoNumero1.text = codigoPuerta[0].ToString(); // primer dígito
-        textoNumero2.text = codigoPuerta[1].ToString(); // segundo dígito
-        textoNumero3.text = codigoPuerta[2].ToString(); // tercer dígito
-        textoNumero4.text = codigoPuerta[3].ToString(); // cuarto dígito
-    }
+    //private void MostrarEnLosTextos()
+    //{
+    //    //textoNumero1.text = codigoPuerta[0].ToString(); // primer dígito
+    //    //textoNumero2.text = codigoPuerta[1].ToString(); // segundo dígito
+    //    //textoNumero3.text = codigoPuerta[2].ToString(); // tercer dígito
+    //    //textoNumero4.text = codigoPuerta[3].ToString(); // cuarto dígito
+    //}
 }
