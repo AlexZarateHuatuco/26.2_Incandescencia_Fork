@@ -23,6 +23,10 @@ public class JumpscareController : MonoBehaviour
 
     private bool isPlaying = false;
 
+    [Header("Sonidos")]
+    public AudioSource jumpscareSound;
+    public AudioSource ambientSound;
+    public float attackDelay = 0.6f;
     void Start()
     {
         if (jumpscareImage != null)
@@ -63,6 +67,17 @@ public class JumpscareController : MonoBehaviour
 
     IEnumerator JumpscareSequence()
     {
+        if (ambientSound != null)
+        {
+            ambientSound.Stop();
+        }
+
+        if (jumpscareSound != null)
+        {
+            jumpscareSound.Play();
+        }
+
+        yield return new WaitForSecondsRealtime(attackDelay);
         isPlaying = true;
 
         Vector2 originalPosition =
