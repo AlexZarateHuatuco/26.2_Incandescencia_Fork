@@ -1,5 +1,6 @@
 using Unity.Cinemachine;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class PlayerController : MonoBehaviour
 {
@@ -42,14 +43,27 @@ public class PlayerController : MonoBehaviour
             healthStatus = false;
 
             Destroy(gameObject);
+
+            SceneManager.LoadScene("GameOver");
         }
     }
 
     private void OnCollisionEnter(Collision collision)
     {
+        // Debug.Log($"Tag: {collision.gameObject.tag}");
         if (collision.gameObject.CompareTag("GiantMoth"))
         {
             healthManager.TakeDamage(1);
         }
     }
+
+	private void OnTriggerEnter(Collider other)
+	{
+        // ...
+        Debug.Log($"Tag: {other.tag}");
+        if (other.CompareTag("GiantMoth"))
+		{
+			healthManager.TakeDamage(1);
+		}
+	}
 }

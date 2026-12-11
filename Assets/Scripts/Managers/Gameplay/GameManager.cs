@@ -120,4 +120,21 @@ public class GameManager : MonoBehaviour
 		Cursor.lockState = CursorLockMode.None;
 		Cursor.visible = true;
 	}
+
+	public void ConsumeRemainingCollectibles()
+	{
+		PlayerPickupCollector collector = player.gameObject.GetComponent<PlayerPickupCollector>();
+
+		if (collector)
+		{
+			bool wasConsumed = collector.Consume();
+
+			if (wasConsumed)
+				Debug.Log("==================== PIEZA DESCARTADA ====================");
+			else
+				Debug.Log("================ NO SE CONSUMIÓ NADA ================");
+		}
+		else
+            Debug.Log("EL JUGADOR NO TIENE EL RECOLECTOR DE ITEMS");
+    }
 }

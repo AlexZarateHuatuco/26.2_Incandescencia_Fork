@@ -18,6 +18,12 @@ EditorBuildSettings:
     path: Assets/Scenes/Credits.unity
     guid: 0a461f53adaed6541b6add23b6db1e60
   - enabled: 1
+    path: Assets/Scenes/GameOver.unity
+    guid: 5cca7eee3473c8648943c096f6d75ed7
+  - enabled: 1
+    path: Assets/Scenes/Fin.unity
+    guid: 8abd9737841edef43b3f2e8424a53052
+  - enabled: 1
     path: Assets/Scenes/Multiplayer.unity
     guid: 226843b13f5d8124b99b8038192cdab1
   m_configObjects:

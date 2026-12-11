@@ -17,6 +17,7 @@ TagManager:
   - PanelLlave
   - PanelEngranaje
   - TextoOculto
+  - Puerta
   layers:
   - Default
   - TransparentFX

@@ -22,4 +22,9 @@ public class MonsterMovement : MonoBehaviour
         else
             rb.linearVelocity = new Vector3(0.0f, rb.linearVelocity.y, 0.0f);
     }
+
+	private void OnCollisionEnter(Collision collision)
+	{
+        Debug.Log($"Monstruo chocó con... {collision.gameObject.tag}");
+	}
 }

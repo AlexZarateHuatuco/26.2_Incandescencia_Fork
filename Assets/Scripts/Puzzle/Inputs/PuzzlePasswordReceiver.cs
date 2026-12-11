@@ -22,6 +22,7 @@ public class PuzzlePasswordReceiver : PuzzleComponent
 
     private void Start()
     {
+        expectedPassword = FibonacciKeycode.Instance.HacerCodigoFibonacci();
         OnInputChanged?.Invoke(currentInput);
     }
 
