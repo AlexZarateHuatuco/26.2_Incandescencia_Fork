@@ -10,6 +10,9 @@ public class PuzzlePieceReceptacle : PuzzleComponent, IPuzzleProgressProvider, I
 	[SerializeField][Range(0, 100)] private int fakePieceSpawnChance = 40;
 	[SerializeField] private CollectibleType expectedType;
 	[SerializeField] private string navmeshAreaName;
+
+	[SerializeField] private FibonacciTime fibonacciTime;
+	[SerializeField] private RoomTimeUI roomTimeUI;
 	private GameplayUIManager guim;
 
 	readonly private List<GameObject> piecesGOs = new();
@@ -92,6 +95,28 @@ public class PuzzlePieceReceptacle : PuzzleComponent, IPuzzleProgressProvider, I
 			{
 				AudioManager.Instance.SFXActivationDefault();
                 Activate();
+
+				if (fibonacciTime != null)
+				{
+					fibonacciTime.CompleteRoom();
+				}
+				else
+				{
+                    RoomTimeUI targetRoomTime;
+                    if (roomTimeUI != null)
+                    {
+                        targetRoomTime = roomTimeUI;
+                    }
+                    else
+                    {
+                        targetRoomTime = RoomTimeUI.Instance;
+                    }
+
+                    if (targetRoomTime != null)
+                    {
+                        targetRoomTime.RegisterRoomCompleted();
+                    }
+                }
             }
 		}
 	}

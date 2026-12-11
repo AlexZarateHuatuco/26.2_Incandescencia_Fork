@@ -7,6 +7,9 @@ public class PuzzlePasswordReceiver : PuzzleComponent
     [SerializeField] private string expectedPassword;
     [SerializeField][Min(4)] private int maxCharacters = 10;
 
+    [SerializeField] private FibonacciTime fibonacciTime;
+    [SerializeField] private RoomTimeUI roomTimeUI;
+
     public UnityEvent OnPasswordCorrect;
     public UnityEvent OnPasswordWrong;
 
@@ -58,6 +61,29 @@ public class PuzzlePasswordReceiver : PuzzleComponent
         {
             Debug.Log("¡Clave correcta!");
             Activate();
+
+            if (fibonacciTime != null)
+            {
+                fibonacciTime.CompleteRoom();
+            }
+            else
+            {
+                RoomTimeUI targetRoomTime;
+                if (roomTimeUI != null)
+                {
+                    targetRoomTime = roomTimeUI;
+                }
+                else
+                {
+                    targetRoomTime = RoomTimeUI.Instance;
+                }
+
+                if (targetRoomTime != null)
+                {
+                    targetRoomTime.RegisterRoomCompleted();
+                }
+            }
+
             OnPasswordCorrect?.Invoke();
             AudioManager.Instance.SFXActivationDefault();
         }

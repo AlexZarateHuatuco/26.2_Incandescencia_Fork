@@ -122,5 +122,12 @@ public class MonsterSummonManager : MonoBehaviour
             spawnerTransform.position.z + monsterTeleportStep
         );
     }
+
+    public void SetNewCountdown(float newTime)
+    {
+        countdown = Mathf.Max(0f, newTime);
+        backupCountdown = countdown;
+        monsterHasBeenSummoned = false;
+    }
 }
 
