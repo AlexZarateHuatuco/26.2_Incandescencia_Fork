@@ -36,5 +36,6 @@ public class PlayerPickupCollector : MonoBehaviour, IInteractable
     public void Interact()
     {
         // ...
+        Debug.Log("Quiero interactuar pero no tengo rigging ;-;");
     }
 }

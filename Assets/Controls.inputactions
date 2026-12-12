@@ -112,23 +112,23 @@
                 },
                 {
                     "name": "",
-                    "id": "730e2ab9-1c7b-4ec0-9b41-dea856363a78",
-                    "path": "<Mouse>/leftButton",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": ";Mouse & Keyboard",
-                    "action": "ToggleSelfLight",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
                     "id": "c05d45e4-20b9-4a5b-8390-da9d6a7fde31",
                     "path": "<Keyboard>/escape",
                     "interactions": "",
                     "processors": "",
                     "groups": ";Mouse & Keyboard",
                     "action": "Pause",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "59f4eea1-0eee-4ff1-b48f-015daa76a18d",
+                    "path": "<Keyboard>/u",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "ToggleSelfLight",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

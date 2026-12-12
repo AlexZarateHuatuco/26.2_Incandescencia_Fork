@@ -18,8 +18,11 @@ public class SetNameUI : MonoBehaviour
 
         foreach (GameObject player in players)
         {
-            player.GetComponent<Player>().Setname(nameInputField.text);
-        }
+            if (player.GetComponent<Player>() != null)
+            {
+                player.GetComponent<Player>().Setname(nameInputField.text);
+            }
+        }   
         Destroy(gameObject);
     }
 }

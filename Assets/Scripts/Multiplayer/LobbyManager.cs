@@ -38,7 +38,7 @@ public class LobbyManager : MonoBehaviour
         }
         catch (Exception e)
         {
-            Debug.LogError($"Failed to host a session: {e.Message}");
+            Debug.LogError($"Failed to host a session: {e.Message}"); 
         }
     }
 

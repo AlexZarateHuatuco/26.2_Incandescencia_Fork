@@ -1,96 +1,63 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 public class PadVirtualMovil : MonoBehaviour
 {
     public enum AccionPad
     {
         AlternarLuz,
-        EncenderLuz,
-        ApagarLuz,
-        Interactuar,
-        AlternarPausa,
-        PausarJuego,
-        ReanudarJuego
+        Interactuar
     }
 
-    [SerializeField] private PlayerMovement scriptMovimiento;
-    [SerializeField] private PlayerAim scriptCamara;
-    [SerializeField] private LightSrcComponent lampara;
-    [SerializeField] private MonoBehaviour objetivoInteractuable;
-    [SerializeField] private GameObject menuPausa;
-    [SerializeField] private bool pausarTiempoAlAbrir = true;
+    private PlayerAim playerAim;
+    private PlayerSelfLight playerSelfLight;
+    private LightSrcComponent lightSrc;
+    private PlayerPickupCollector pickupCollector;
 
-    private Vector2 entradaMovimiento = Vector2.zero;
-    private Vector2 entradaCamara = Vector2.zero;
-    private bool estaPausado = false;
+    [SerializeField] private Button luzButton;
+    [SerializeField] private Button interactuarButton;
 
-    public Vector2 EntradaMovimiento
+    private void Awake()
     {
-        get { return entradaMovimiento; }
-        set { entradaMovimiento = value; }
-    }
-
-    public Vector2 EntradaCamara
-    {
-        get { return entradaCamara; }
-        set { entradaCamara = value; }
-    }
-
-    public PlayerMovement ScriptMovimiento
-    {
-        get { return scriptMovimiento; }
-        set { scriptMovimiento = value; }
-    }
-
-    public PlayerAim ScriptCamara
-    {
-        get { return scriptCamara; }
-        set { scriptCamara = value; }
-    }
-
-    public MonoBehaviour ObjetivoInteractuable
-    {
-        get { return objetivoInteractuable; }
-        set { objetivoInteractuable = value; }
-    }
-
-    public GameObject MenuPausa
-    {
-        get { return menuPausa; }
-        set { menuPausa = value; }
-    }
-
-    public bool EstaPausado
-    {
-        get { return estaPausado; }
-        set { estaPausado = value; }
+        BuscarComponentesJugador();
     }
 
     private void Start()
     {
-        if (menuPausa != null)
+        if (luzButton != null)
         {
-            menuPausa.SetActive(false);
+            luzButton.onClick.AddListener(AlternarLuz);
+        }
+
+        if (interactuarButton != null)
+        {
+            interactuarButton.onClick.AddListener(Interactuar);
         }
     }
 
     private void Update()
     {
-        switch (estaPausado)
+        if (lightSrc == null || pickupCollector == null)
         {
-            case true:
-                return;
-            case false:
-                NotificarScripts();
-                break;
+            BuscarComponentesJugador();
         }
     }
 
-    private void NotificarScripts()
+    public void BuscarComponentesJugador()
     {
-        if (scriptMovimiento == null && scriptCamara == null)
+        GameObject[] players = GameObject.FindGameObjectsWithTag("Player");
+
+        for (int i = 0; i < players.Length; i++)
         {
-            return;
+            GameObject player = players[i];
+            if (player != null && player.GetComponent<Player>() != null)
+            {
+                
+                playerSelfLight = player.GetComponent<PlayerSelfLight>();
+                lightSrc = player.GetComponent<LightSrcComponent>();
+                pickupCollector = player.GetComponent<PlayerPickupCollector>();
+                return;
+            }
         }
     }
 
@@ -99,111 +66,66 @@ public class PadVirtualMovil : MonoBehaviour
         switch (accion)
         {
             case AccionPad.AlternarLuz:
-                AlternarLampara();
+                AlternarLuz();
                 break;
-            case AccionPad.EncenderLuz:
-                if (lampara != null)
-                {
-                    lampara.IsOn = true;
-                }
-                break;
-            case AccionPad.ApagarLuz:
-                if (lampara != null)
-                {
-                    lampara.IsOn = false;
-                }
-                break;
+
             case AccionPad.Interactuar:
-                InteractuarConObjetivo();
-                break;
-            case AccionPad.AlternarPausa:
-                AlternarPausa();
-                break;
-            case AccionPad.PausarJuego:
-                PausarJuego();
-                break;
-            case AccionPad.ReanudarJuego:
-                ReanudarJuego();
+                Interactuar();
                 break;
         }
     }
 
-    public void EstablecerMovimiento(Vector2 direccion)
+    public void AlternarLuz()
     {
-        entradaMovimiento = direccion;
-    }
+        if (lightSrc == null)
+        {
+            BuscarComponentesJugador();
+        }
 
-    public void EstablecerCamara(Vector2 direccion)
-    {
-        entradaCamara = direccion;
-    }
-
-    public void AlternarLampara()
-    {
-        if (lampara == null)
+        if (lightSrc == null)
         {
             return;
         }
-        switch (lampara.IsOn)
+
+        switch (lightSrc.IsOn)
         {
             case true:
-                lampara.IsOn = false;
+                lightSrc.IsOn = false;
                 break;
+
             case false:
-                lampara.IsOn = true;
+                lightSrc.IsOn = true;
                 break;
         }
     }
 
-    public void InteractuarConObjetivo()
+    public void EstablecerEstadoLuz(bool encendida)
     {
-        if (objetivoInteractuable == null)
+        if (lightSrc == null)
+        {
+            BuscarComponentesJugador();
+        }
+
+        if (lightSrc == null)
         {
             return;
         }
-        IInteractable interactuable = objetivoInteractuable as IInteractable;
-        if (interactuable != null)
-        {
-            interactuable.Interact();
-        }
+
+        lightSrc.IsOn = encendida;
     }
 
-    public void AlternarPausa()
+    public void Interactuar()
     {
-        switch (estaPausado)
+        if (pickupCollector == null)
         {
-            case true:
-                ReanudarJuego();
-                break;
-            case false:
-                PausarJuego();
-                break;
+            BuscarComponentesJugador();
         }
-    }
 
-    public void PausarJuego()
-    {
-        estaPausado = true;
-        if (menuPausa != null)
+        if (pickupCollector == null)
         {
-            menuPausa.SetActive(true);
+            return;
         }
-        if (pausarTiempoAlAbrir == true)
-        {
-            Time.timeScale = 0f;
-        }
-    }
 
-    public void ReanudarJuego()
-    {
-        estaPausado = false;
-        if (menuPausa != null)
-        {
-            menuPausa.SetActive(false);
-        }
-        if (pausarTiempoAlAbrir == true)
-        {
-            Time.timeScale = 1f;
-        }
+        pickupCollector.Interact();
     }
 }

@@ -19,6 +19,8 @@ public class Player : NetworkBehaviour
     [SerializeField] private TextMeshPro text;
 
     [SerializeField] private GameObject bulletPrefab;
+
+    [SerializeField] private MeshRenderer meshRenderer;
     private Vector3 shootDirection;
     private void Awake()
     {
@@ -29,11 +31,11 @@ public class Player : NetworkBehaviour
     {
         if (IsOwner)
         {
-            GetComponent<MeshRenderer>().material = playerMaterial;
+            meshRenderer.material = playerMaterial;
         }
         else
         {
-            GetComponent<MeshRenderer>().material = enemyMaterial;
+            meshRenderer.material = enemyMaterial;
         }
     }
 

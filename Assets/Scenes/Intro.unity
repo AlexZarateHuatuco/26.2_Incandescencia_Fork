@@ -369,7 +369,7 @@ MonoBehaviour:
   fadeOverlay: {fileID: 875205570}
   fadeDuration: 1.5
   blackHoldDuration: 0.5
-  nextScene: GameplayProps
+  nextScene: GameplayProps 1
 --- !u!4 &109455800
 Transform:
   m_ObjectHideFlags: 0

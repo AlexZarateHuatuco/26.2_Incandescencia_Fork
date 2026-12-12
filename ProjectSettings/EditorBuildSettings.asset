@@ -26,6 +26,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Multiplayer.unity
     guid: 226843b13f5d8124b99b8038192cdab1
+  - enabled: 1
+    path: Assets/Scenes/GPMulti.unity
+    guid: 709465c1a5c6c134ca83e52fee1dee19
+  - enabled: 1
+    path: Assets/Scenes/GameplayProps 1.unity
+    guid: 38f7a726a3aba5a4da4d6cc8606a1d0c
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: d3ac5921fc733d94eaea7dafa55fde14, type: 3}
   m_UseUCBPForAssetBundles: 0

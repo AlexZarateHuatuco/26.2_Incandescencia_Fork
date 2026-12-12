@@ -23,12 +23,12 @@ public class GameManager : MonoBehaviour
 			{
 				case GameState.Playing:
 					gameplayUIManager.PausePanelState = false;
-					HideCursor();
+					//HideCursor();
 					Time.timeScale = 1.0f;
 					break;
 				case GameState.Paused:
 					gameplayUIManager.PausePanelState = true;
-					ReleaseCursor();
+					//ReleaseCursor();
 					Time.timeScale = 0.0f;
 					break;
 				case GameState.GameOver:
@@ -55,14 +55,14 @@ public class GameManager : MonoBehaviour
 	private void OnDestroy()
 	{
 		Time.timeScale = 1.0f;
-		ReleaseCursor();
+		//ReleaseCursor();
 	}
 
 	private void Awake()
 	{
 		Time.timeScale = 1.0f;
 		player = GameObject.FindWithTag("Player").GetComponent<PlayerController>();
-		HideCursor();
+		//HideCursor();
 	}
 
 	private void Update()
@@ -73,7 +73,7 @@ public class GameManager : MonoBehaviour
         gameplayUIManager.CountdownText = TimeSpan.FromSeconds(monsterSummonManager.CountdownTimer).ToString(@"mm\:ss");
     }
 
-	private void OnApplicationFocus(bool focus)
+	/*private void OnApplicationFocus(bool focus)
 	{
 		if (focus)
 		{
@@ -82,7 +82,7 @@ public class GameManager : MonoBehaviour
 			else
 				ReleaseCursor();
 		}
-	}
+	}*/
 
 	private void OnPauseButtonPressed(InputAction.CallbackContext context)
 	{
@@ -109,7 +109,7 @@ public class GameManager : MonoBehaviour
 		player.MovementActive = true;
 	}
 
-	private void HideCursor()
+	/*private void HideCursor()
 	{
 		Cursor.lockState = CursorLockMode.Locked;
 		Cursor.visible = false;
@@ -119,7 +119,7 @@ public class GameManager : MonoBehaviour
 	{
 		Cursor.lockState = CursorLockMode.None;
 		Cursor.visible = true;
-	}
+	}*/
 
 	public void ConsumeRemainingCollectibles()
 	{
